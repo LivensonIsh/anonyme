@@ -105,6 +105,51 @@ bash utils/leak_test.sh
 - Affiche l’IP via curl
 - Résout via OpenDNS pour détecter les fuites
 
+
+### 🔧 Désinstallation
+
+Pour supprimer proprement Anonyme :
+
+```bash
+bash scripts/uninstall.sh
+
+---
+option élégantes pour intégrer la commande uninstall et recommandée
+
+dans la racine  tu rends le CLI exécutable :
+
+`bash
+chmod +x bin/anonyme
+`
+
+Et tu ajoutes à ton PATH :
+
+`bash
+export PATH="$HOME/anonyme/bin:$PATH"
+`
+
+Tu peux alors exécuter :
+
+`bash
+anonyme uninstall
+`
+
+---
+
+🔹 Option 2 : Appel direct depuis la racine
+
+Si tu préfères ne pas créer de CLI pour l’instant, tu peux simplement documenter :
+
+`bash
+bash scripts/uninstall.sh
+`
+
+## 🧩 Bonus CLI : intégration dans `anonyme.sh`
+
+
+```bash
+./anonyme uninstall
+
 ---
 
 🧠 Modules inclus

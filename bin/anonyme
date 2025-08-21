@@ -1,0 +1,12 @@
+#!/bin/bash
+
+case "$1" in
+    uninstall)
+        bash "$(dirname "$0")/../scripts/uninstall.sh"
+        ;;
+    *)
+        echo "Usage : anonyme [uninstall]"
+        ;;
+esac
+
+
