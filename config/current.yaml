@@ -1,0 +1,26 @@
+mode: termux
+root_required: false
+
+modules:
+  mac_spoof: disabled
+  vpn_init: proxychains_orbot
+  dns_harden: fallback_dns
+  tor_proxy: enabled
+  scan_web: enabled
+  brute_login: enabled
+  sandbox_browser: disabled
+
+containers:
+  engine: proot-distro
+  distro: debian
+  injection_script: modules/init_vm.sh
+
+branding:
+  banner_style: ascii_minimal
+  layout: dynamic
+  theme: dark_terminal
+  logo: "ANONYME"
+  tagline: "Rootless. Ruthless. Reversible."
+
+brute_wordlist: rockyou.txt
+brute_userlist: common_users.txt

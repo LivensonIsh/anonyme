@@ -2,3 +2,5 @@ stealth_mode: true
 vpn_provider: mullvad
 dns_strategy: dnscrypt
 ui_theme: cyberpunk
+brute_wordlist: rockyou.txt
+brute_userlist: common_users.txt
